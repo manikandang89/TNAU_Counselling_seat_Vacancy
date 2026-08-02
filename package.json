@@ -1,0 +1,20 @@
+{
+  "name": "tnea-2026-vacancy-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TNEA 2026 Round 1 general academic vacancy explorer — multi-select filters for course, location, college, and community-wise seat availability.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.1.4"
+  }
+}
